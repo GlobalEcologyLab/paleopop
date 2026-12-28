@@ -13,6 +13,7 @@ This extension of the poems pattern-oriented modeling (POM) framework provides a
 Useful links:
 \itemize{
   \item \url{https://github.com/GlobalEcologyLab/paleopop/}
+  \item \url{https://globalecologylab.github.io/paleopop/}
   \item Report bugs at \url{https://github.com/GlobalEcologyLab/paleopop/issues}
 }
 
@@ -22,6 +23,7 @@ Useful links:
 
 Authors:
 \itemize{
+  \item July Pilowsky \email{pilowskyj@caryinstitute.org} (\href{https://orcid.org/0000-0002-6376-2585}{ORCID})
   \item Sean Haythorne \email{sean.haythorne@adelaide.edu.au}
   \item Stuart Brown \email{s.brown@adelaide.edu.au} (\href{https://orcid.org/0000-0002-0669-1418}{ORCID})
   \item Damien Fordham \email{damien.fordham@adelaide.edu.au} (\href{https://orcid.org/0000-0003-2137-5592}{ORCID})

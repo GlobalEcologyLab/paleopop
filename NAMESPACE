@@ -6,13 +6,19 @@ export(PaleoRegion)
 export(paleopop_simulator)
 export(region_subset)
 importFrom(R6,R6Class)
-importFrom(poems,Region)
-importFrom(poems,SimulationModel)
-importFrom(poems,SimulationResults)
-importFrom(sf,st_as_sf)
-importFrom(sf,st_geometry)
-importFrom(sf,st_join)
-importFrom(sf,st_nearest_feature)
+importFrom(poems,
+  Region,
+  SimulationModel,
+  SimulationResults
+)
+importFrom(sf,
+  st_as_sf,
+  st_geometry,
+  st_join,
+  st_nearest_feature
+)
 importFrom(trend,sens.slope)
-importFrom(utils,read.csv)
-importFrom(utils,read.table)
+importFrom(utils,
+  read.csv,
+  read.table
+)
